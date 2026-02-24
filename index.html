@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mural da Turma</title>
+    <style>
+        /* Estilos básicos para deixar o site bonito */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        nav {
+            background-color: #34495e;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #ecf0f1;
+            color: #2c3e50;
+            border-radius: 4px;
+        }
+        main {
+            padding: 20px;
+            max-width: 800px;
+            margin: 20px auto;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h2 {
+            color: #2980b9;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 5px;
+        }
+        .aviso-card {
+            border-left: 5px solid #e74c3c;
+            background-color: #fdf2f2;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+        .aviso-card.sucesso {
+            border-left-color: #27ae60;
+            background-color: #f0fdf4;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        footer {
+            text-align: center;
+            padding: 15px 0;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📚 Portal da Nossa Turma</h1>
+        <p>Espaço digital para anotações, trabalhos e avisos importantes.</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#avisos">Avisos</a>
+        <a href="#materiais">Materiais</a>
+    </nav>
+
+    <main>
+        <section id="inicio">
+            <h2>Olá, alunos! 👋</h2>
+            <p>Este é o nosso site criado especialmente para organizar os conteúdos das nossas aulas. Usem o menu acima para navegar pelas seções.</p>
+        </section>
+
+        <section id="avisos">
+            <h2>📢 Últimos Avisos</h2>
+            
+            <div class="aviso-card">
+                <strong>Atenção: Data da Prova!</strong><br>
+                A nossa avaliação bimestral será na próxima sexta-feira. Não esqueçam de revisar o capítulo 4 da apostila.
+            </div>
+
+            <div class="aviso-card sucesso">
+                <strong>Trabalho em Grupo</strong><br>
+                Parabéns a todos pelas apresentações de ontem! As notas já estão disponíveis no sistema da escola.
+            </div>
+        </section>
+
+        <section id="materiais">
+            <h2>📂 Materiais de Apoio</h2>
+            <p>Clique nos links abaixo para baixar os conteúdos das últimas aulas:</p>
+            <ul>
+                <li><a href="#">Resumo de Matemática - Frações (PDF)</a></li>
+                <li><a href="#">Slides da aula de História do Brasil (Apresentação)</a></li>
+                <li><a href="#">Lista de Exercícios de Revisão (Documento)</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Criado para uso em sala de aula.</p>
+    </footer>
+
+</body>
+</html>
